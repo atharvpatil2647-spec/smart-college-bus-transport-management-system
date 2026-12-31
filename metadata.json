@@ -1,0 +1,6 @@
+{
+  "name": "Smart College Bus Transport Management System",
+  "description": "Engineering college transport management portal with Admin, Student, and Driver dashboards, 20 imported bus routes, live map tracking, QR attendance, and fee management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
